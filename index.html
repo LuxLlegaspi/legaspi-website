@@ -3,56 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumen Cut Studio</title>
-    <link rel="stylesheet" href="style.css"/>
+    <title>Lumen Cut Studio | Freelance Video Editor Philippines</title>
+    <meta name="description" content="Lumen Cut Studio is a freelance video editor in Valencia City, Bukidnon. Short-form, YouTube, wedding and promo video editing.">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="bar">
-        <div class="wrap">
-        <a class="brand" href="#home" aria-label="Lumen Cut Studio, home ">
-            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
-                <circle cx="20" cy="20" r="18" fill="var(--amber)"/>
-                <path d="M14 2 3.5 5.5v8c0 6.2 4.2 10.4 10.5 12.5 6.3-2.1 10.5-6.3 10.5-12.5v-8Z" fill="none" stroke="#F4F1EA" stroke-width="2"/>
-                <path d="m11 9.5 7 4.5-7 4.5Z" fill="#FFB000"></path>
-            </svg>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <a class="brand" href="#home">
+            <img src="images.jpeg">
             <span>Lumen Cut Studio</span>
         </a>
-        <button class="ghost sm menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
-        <nav id="nav" aria-label="Main">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#portfolio">Porfolio</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#contact">Get a Quote</a></li>
-            </ul>
-        </nav>
-    </div>
-    </header>
-    <main id="view"></main>
-    <footer>
-        <div class="wrap">
-            <a class="brand" href="#home">Lumen Cut Studio</a>
-            <p>Freelance video editor in Valencia City, Bukidnon, Philippines. Working remotely with clients here and abroad.</p>
-        </div>
-        <div>
-            <h4>Pages</h4>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <nav id="mainNav">
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#blog">Blog</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-quote">Contact / Get a Quote</a></li>
             </ul>
-        </div>
-        <div>
-            <h4>Elsewhere</h4>
-            <p>Email and social links are added here when the site goes live.</p>
-            <h4>Privacy</h4>
-            <p>Details you enter in the quote form are used only to reply to your request</p>
-        </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <img src="images/logo.png" alt="Lumen Cut Studio shield logo" class="hero-logo" width="190" height="205">
+            <h1>Raw footage in. Stories people finish watching out.</h1>
+            <p class="tagline">Lumen Cut Studio is a freelance video editor turning your footage into polished, story-driven videos.</p>
+            <a class="btn" href="#contact">Request a Quote</a>
+
+            <!-- Showreel: replace the src with your Vimeo embed link -->
+            <div class="showreel" id="showreel">
+                <button class="play" id="playReel" aria-label="Play the 60-second showreel">&#9654;</button>
+                <span class="timecode">00:00:00 / 00:01:00 &middot; Showreel</span>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <p>Pick a niche to see relevant work. Click a project to read its case study.</p>
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="youtube">YouTube</button>
+                <button class="filter" data-filter="wedding">Weddings</button>
+                <button class="filter" data-filter="ads">Business Ads</button>
+            </div>
+            <div class="card-grid" id="projectGrid">
+                <button class="project" data-cat="youtube" data-title="Travel Vlog Retention Edit" data-goal="Raise average watch time on a 12-minute vlog." data-role="Editor, captions, thumbnail" data-tools="DaVinci Resolve, Canva" data-result="Tighter pacing and clear chapters.">
+                    <span class="thumb t1"></span><strong>Travel Vlog Retention Edit</strong><small>YouTube</small>
+                </button>
+                <button class="project" data-cat="youtube" data-title="Gaming Highlights Reel" data-goal="Turn 3 hours of footage into a 6-minute episode." data-role="Editor, sound cleanup" data-tools="Premiere Pro" data-result="Fast cuts with clean audio.">
+                    <span class="thumb t2"></span><strong>Gaming Highlights Reel</strong><small>YouTube</small>
+                </button>
+                <button class="project" data-cat="wedding" data-title="Garden Wedding Highlight Film" data-goal="Tell the day in 4 emotional minutes." data-role="Editor, color grade" data-tools="DaVinci Resolve" data-result="Warm, cinematic story delivered on the agreed date.">
+                    <span class="thumb t3"></span><strong>Garden Wedding Highlight Film</strong><small>Weddings</small>
+                </button>
+                <button class="project" data-cat="wedding" data-title="Debut Event Recap" data-goal="Capture the key moments of an 18th birthday." data-role="Editor, motion graphics" data-tools="Premiere Pro" data-result="A shareable recap for family and guests.">
+                    <span class="thumb t4"></span><strong>Debut Event Recap</strong><small>Weddings</small>
+                </button>
+                <button class="project" data-cat="ads" data-title="Cafe Promo Ad" data-goal="Drive weekend foot traffic for a local cafe." data-role="Editor, motion graphics" data-tools="Premiere Pro, Canva" data-result="A 30-second vertical ad for Reels and TikTok.">
+                    <span class="thumb t5"></span><strong>Cafe Promo Ad</strong><small>Business Ads</small>
+                </button>
+                <button class="project" data-cat="ads" data-title="Online Shop Product Ad" data-goal="Show product details in 15 seconds." data-role="Editor, color correction" data-tools="DaVinci Resolve" data-result="Clear product shots with captions.">
+                    <span class="thumb t6"></span><strong>Online Shop Product Ad</strong><small>Business Ads</small>
+                </button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Services and Packages</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Short-form</h3>
+                    <p>Reels, TikTok and Shorts up to 60 seconds.</p>
+                    <p class="meta">Turnaround: 2 days &middot; 2 revisions</p>
+                    <a class="btn small" href="#contact" data-service="Short-form">Choose this</a>
+                </article>
+                <article class="card">
+                    <h3>YouTube long-form</h3>
+                    <p>Pacing, captions and thumbnail for videos up to 15 minutes.</p>
+                    <p class="meta">Turnaround: 5 days &middot; 2 revisions</p>
+                    <a class="btn small" href="#contact" data-service="YouTube long-form">Choose this</a>
+                </article>
+                <article class="card">
+                    <h3>Wedding and event</h3>
+                    <p>A highlight film of 3 to 5 minutes with color grade.</p>
+                    <p class="meta">Turnaround: 10 days &middot; 3 revisions</p>
+                    <a class="btn small" href="#contact" data-service="Wedding / Event">Choose this</a>
+                </article>
+                <article class="card">
+                    <h3>Promo and ads</h3>
+                    <p>Product or promo ads with motion graphics and sound cleanup.</p>
+                    <p class="meta">Turnaround: 3 days &middot; 2 revisions</p>
+                    <a class="btn small" href="#contact" data-service="Promo / Ad">Choose this</a>
+                </article>
+            </div>
+            <p class="note">Prices are shared in the quote reply, based on your brief.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>About Lumen Cut Studio</h2>
+            <p>Lumen Cut Studio is a one-person freelance video editing business based in Valencia City, Bukidnon, Philippines. It works remotely with clients in the Philippines and abroad, and it builds every edit for people who watch on their phones.</p>
+            <p>Workflow: you send a brief and footage link, you get a first cut, then revisions until it is right. Tools: DaVinci Resolve, Premiere Pro, Figma and Canva.</p>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <h2>Blog</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>3 cuts that keep viewers watching</h3>
+                    <p>Simple pacing changes that raise retention on short videos.</p>
+                </article>
+                <article class="card">
+                    <h3>Behind the edit: a garden wedding</h3>
+                    <p>How a 6-hour shoot became a 4-minute story.</p>
+                </article>
+                <article class="card">
+                    <h3>How to brief an editor</h3>
+                    <p>What to include so your first cut is close to final.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact / Quote Form Section -->
+        <section id="contact" class="cta">
+            <h2>Request a Quote</h2>
+            <p>Send a short brief. Your email app opens with the details filled in, ready to send.</p>
+            <form id="quoteForm" novalidate>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="service">Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option>Short-form</option>
+                    <option>YouTube long-form</option>
+                    <option>Wedding / Event</option>
+                    <option>Promo / Ad</option>
+                </select>
+
+                <label for="budget">Budget range (PHP)</label>
+                <select id="budget" name="budget">
+                    <option>Under 3,000</option>
+                    <option>3,000 - 10,000</option>
+                    <option>10,000 - 30,000</option>
+                    <option>30,000+</option>
+                </select>
+
+                <label for="deadline">Deadline</label>
+                <input type="date" id="deadline" name="deadline">
+
+                <label for="link">Footage link</label>
+                <input type="url" id="link" name="link" placeholder="https://drive.google.com/...">
+
+                <label for="message">Project brief</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <p class="error" id="formError" role="alert"></p>
+                <button type="submit" class="btn">Send quote request</button>
+            </form>
+            <p class="success" id="formSuccess" hidden>Thanks! Your email app should open now. If it does not, email hello@lumencutstudio.example directly.</p>
+        </section>
+
+    </main>
+
+    <!-- Project case-study dialog -->
+    <dialog id="caseDialog">
+        <h3 id="caseTitle"></h3>
+        <p><strong>Goal:</strong> <span id="caseGoal"></span></p>
+        <p><strong>Role:</strong> <span id="caseRole"></span></p>
+        <p><strong>Tools:</strong> <span id="caseTools"></span></p>
+        <p><strong>Result:</strong> <span id="caseResult"></span></p>
+        <button class="btn small" id="caseClose">Close</button>
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Lumen Cut Studio, Valencia City, Bukidnon, Philippines</p>
+        <p>Email: <a href="mailto:hello@lumencutstudio.example">hello@lumencutstudio.example</a></p>
+        <p>&copy; 2026 Lumen Cut Studio. Website developed by Dave Ruzzel Legaspi.</p>
     </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>

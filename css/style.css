@@ -1,0 +1,232 @@
+/* Lumen Cut Studio - Home Page Styles
+   Developer: Dave Ruzzel Legaspi | Lab Activity 2 | October 2026
+   Palette: #0F1115 background, #1B1F27 cards, #F4F1EA text,
+            #FFB000 amber (buttons, links), #2EC4B6 teal (secondary) */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0F1115;
+    color: #F4F1EA;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+h1, h2, h3 {
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+}
+
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); max-width: 18ch; margin-left: auto; margin-right: auto; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+h3 { font-size: 1.15rem; color: #2EC4B6; }
+
+p { margin: 0 0 1rem; max-width: 62ch; }
+
+a { color: #FFB000; }
+
+img { max-width: 100%; height: auto; }
+
+/* Header and navigation */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 5%;
+    background: #1B1F27;
+    border-bottom: 2px solid #FFB000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #F4F1EA;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem 0.9rem;
+    border-radius: 6px;
+    color: #F4F1EA;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a:focus {
+    background: #FFB000;
+    color: #0F1115;
+}
+
+/* Sections: spacing so nothing touches */
+main section {
+    padding: 4rem 5%;
+    margin-bottom: 1.5rem;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background: radial-gradient(circle at 50% 0%, #1B1F27 0%, #0F1115 70%);
+}
+
+.hero .tagline {
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+}
+
+.hero-logo {
+    margin-bottom: 1.5rem;
+}
+
+.about {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+}
+
+/* Feature cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.card {
+    padding: 1.5rem;
+    background: #1B1F27;
+    border-radius: 12px;
+    border-left: 4px solid #2EC4B6;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+/* Call-to-action button */
+.btn {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    background: #FFB000;
+    color: #0F1115;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover,
+.btn:focus {
+    background: #F4F1EA;
+    transform: translateY(-2px);
+}
+
+.cta {
+    text-align: center;
+    background: #1B1F27;
+    border-radius: 16px;
+    margin: 0 5% 3rem;
+}
+
+.cta p {
+    margin: 0 auto 1.5rem;
+}
+
+/* Footer */
+.site-footer {
+    padding: 2rem 5%;
+    background: #1B1F27;
+    border-top: 2px solid #FFB000;
+    font-size: 0.95rem;
+}
+
+.site-footer p {
+    margin: 0 0 0.4rem;
+    max-width: none;
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    .site-header { justify-content: center; }
+    main section { padding: 2.5rem 6%; }
+}
+
+/* ---------- Functional additions ---------- */
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+.site-header { position: sticky; top: 0; z-index: 10; }
+nav a.current { background: #2EC4B6; color: #0F1115; }
+nav a.nav-quote { border: 2px solid #FFB000; }
+.menu-toggle { display: none; background: #FFB000; color: #0F1115; border: 0; border-radius: 6px; padding: 0.5rem 1rem; font-weight: 600; cursor: pointer; }
+
+main section { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.hero { max-width: none; }
+
+/* Showreel */
+.showreel { position: relative; max-width: 760px; aspect-ratio: 16 / 9; margin: 3rem auto 0; border-radius: 12px; background: linear-gradient(135deg, #1B1F27, #0F1115); border: 1px solid #2EC4B6; display: grid; place-items: center; }
+.play { width: 72px; height: 72px; border-radius: 50%; border: 0; background: #FFB000; color: #0F1115; font-size: 1.6rem; cursor: pointer; }
+.play:hover, .play:focus { background: #F4F1EA; }
+.timecode { position: absolute; left: 1rem; bottom: 0.8rem; font-family: "JetBrains Mono", monospace; font-size: 0.8rem; }
+
+/* Filters and project cards */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0; }
+.filter { background: #1B1F27; color: #F4F1EA; border: 1px solid #2EC4B6; border-radius: 999px; padding: 0.4rem 1.1rem; cursor: pointer; font: inherit; }
+.filter:hover, .filter.active { background: #2EC4B6; color: #0F1115; }
+.project { display: flex; flex-direction: column; gap: 0.4rem; text-align: left; background: #1B1F27; color: #F4F1EA; border: 0; border-radius: 12px; padding: 0 0 1rem; cursor: pointer; font: inherit; overflow: hidden; }
+.project[hidden] { display: none; }
+.project strong, .project small { padding: 0 1rem; }
+.project small { color: #2EC4B6; }
+.project:hover { outline: 2px solid #FFB000; }
+.thumb { display: block; aspect-ratio: 16 / 9; }
+.t1 { background: linear-gradient(135deg, #2EC4B6, #0F1115); }
+.t2 { background: linear-gradient(135deg, #5b5bd6, #0F1115); }
+.t3 { background: linear-gradient(135deg, #FFB000, #0F1115); }
+.t4 { background: linear-gradient(135deg, #e0577a, #0F1115); }
+.t5 { background: linear-gradient(135deg, #8bc34a, #0F1115); }
+.t6 { background: linear-gradient(135deg, #ff7043, #0F1115); }
+
+.meta { color: #2EC4B6; font-size: 0.9rem; }
+.btn.small { padding: 0.5rem 1.2rem; font-size: 0.95rem; }
+.note { margin-top: 1.5rem; }
+
+/* Form */
+form { display: grid; gap: 0.4rem; max-width: 560px; margin: 1.5rem auto 0; text-align: left; }
+label { font-weight: 600; margin-top: 0.6rem; }
+input, select, textarea { width: 100%; padding: 0.7rem; background: #0F1115; color: #F4F1EA; border: 1px solid #3a4150; border-radius: 8px; font: inherit; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #FFB000; }
+form .btn { border: 0; margin-top: 1rem; cursor: pointer; justify-self: start; }
+.error { color: #ff8a80; min-height: 1.4rem; margin: 0.5rem 0 0; }
+.success { color: #2EC4B6; margin: 1rem auto 0; }
+
+/* Dialog */
+dialog { background: #1B1F27; color: #F4F1EA; border: 2px solid #FFB000; border-radius: 12px; padding: 2rem; max-width: 460px; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.7); }
+
+@media (max-width: 760px) {
+    .menu-toggle { display: block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav ul { flex-direction: column; }
+}
