@@ -12,10 +12,9 @@
     <!-- Header and Navigation -->
     <header class="site-header">
         <a class="brand" href="#home">
-            <img src="images.jpeg">
+            <img src="image/logo.png" alt="Lumen Cut Studio logo" width="40" height="43">
             <span>Lumen Cut Studio</span>
         </a>
-        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
         <nav id="mainNav">
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -32,47 +31,74 @@
 
         <!-- Hero Section -->
         <section class="hero" id="home">
-            <img src="images/logo.png" alt="Lumen Cut Studio shield logo" class="hero-logo" width="190" height="205">
+            <img src="image/logo.png" alt="Lumen Cut Studio shield logo" class="hero-logo" width="190" height="205">
             <h1>Raw footage in. Stories people finish watching out.</h1>
             <p class="tagline">Lumen Cut Studio is a freelance video editor turning your footage into polished, story-driven videos.</p>
             <a class="btn" href="#contact">Request a Quote</a>
 
-            <!-- Showreel: replace the src with your Vimeo embed link -->
+            <!-- Showreel: ilisi ang filename sa imong video -->
             <div class="showreel" id="showreel">
-                <button class="play" id="playReel" aria-label="Play the 60-second showreel">&#9654;</button>
-                <span class="timecode">00:00:00 / 00:01:00 &middot; Showreel</span>
+                <video controls preload="metadata" playsinline>
+                    <source src="videos/lumen-videos.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
             </div>
         </section>
 
         <!-- Portfolio Section -->
         <section id="portfolio">
             <h2>Portfolio</h2>
-            <p>Pick a niche to see relevant work. Click a project to read its case study.</p>
-            <div class="filters" role="group" aria-label="Filter projects">
-                <button class="filter active" data-filter="all">All</button>
-                <button class="filter" data-filter="youtube">YouTube</button>
-                <button class="filter" data-filter="wedding">Weddings</button>
-                <button class="filter" data-filter="ads">Business Ads</button>
-            </div>
+            <p>Watch some of my recent work: YouTube, weddings and business ads.</p>
             <div class="card-grid" id="projectGrid">
-                <button class="project" data-cat="youtube" data-title="Travel Vlog Retention Edit" data-goal="Raise average watch time on a 12-minute vlog." data-role="Editor, captions, thumbnail" data-tools="DaVinci Resolve, Canva" data-result="Tighter pacing and clear chapters.">
-                    <span class="thumb t1"></span><strong>Travel Vlog Retention Edit</strong><small>YouTube</small>
-                </button>
-                <button class="project" data-cat="youtube" data-title="Gaming Highlights Reel" data-goal="Turn 3 hours of footage into a 6-minute episode." data-role="Editor, sound cleanup" data-tools="Premiere Pro" data-result="Fast cuts with clean audio.">
-                    <span class="thumb t2"></span><strong>Gaming Highlights Reel</strong><small>YouTube</small>
-                </button>
-                <button class="project" data-cat="wedding" data-title="Garden Wedding Highlight Film" data-goal="Tell the day in 4 emotional minutes." data-role="Editor, color grade" data-tools="DaVinci Resolve" data-result="Warm, cinematic story delivered on the agreed date.">
-                    <span class="thumb t3"></span><strong>Garden Wedding Highlight Film</strong><small>Weddings</small>
-                </button>
-                <button class="project" data-cat="wedding" data-title="Debut Event Recap" data-goal="Capture the key moments of an 18th birthday." data-role="Editor, motion graphics" data-tools="Premiere Pro" data-result="A shareable recap for family and guests.">
-                    <span class="thumb t4"></span><strong>Debut Event Recap</strong><small>Weddings</small>
-                </button>
-                <button class="project" data-cat="ads" data-title="Cafe Promo Ad" data-goal="Drive weekend foot traffic for a local cafe." data-role="Editor, motion graphics" data-tools="Premiere Pro, Canva" data-result="A 30-second vertical ad for Reels and TikTok.">
-                    <span class="thumb t5"></span><strong>Cafe Promo Ad</strong><small>Business Ads</small>
-                </button>
-                <button class="project" data-cat="ads" data-title="Online Shop Product Ad" data-goal="Show product details in 15 seconds." data-role="Editor, color correction" data-tools="DaVinci Resolve" data-result="Clear product shots with captions.">
-                    <span class="thumb t6"></span><strong>Online Shop Product Ad</strong><small>Business Ads</small>
-                </button>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/travel-vlog1.mp4"></video>
+                    <strong>Travel Vlog Retention Edit</strong>
+                    <small>YouTube</small>
+                    <p class="detail"><b>Goal:</b> Raise average watch time on a 12-minute vlog.</p>
+                    <p class="detail"><b>Result:</b> Tighter pacing and clear chapters.</p>
+                </article>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/gaming-higlights1.mp4"></video>
+                    <strong>Gaming Highlights Reel</strong>
+                    <small>YouTube</small>
+                    <p class="detail"><b>Goal:</b> Turn 3 hours of footage into a 6-minute episode.</p>
+                    <p class="detail"><b>Result:</b> Fast cuts with clean audio.</p>
+                </article>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/garden-wedding1.mp4"></video>
+                    <strong>Garden Wedding Highlight Film</strong>
+                    <small>Weddings</small>
+                    <p class="detail"><b>Goal:</b> Tell the day in 4 emotional minutes.</p>
+                    <p class="detail"><b>Result:</b> Warm, cinematic story delivered on the agreed date.</p>
+                </article>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/debut-even1.mp4"></video>
+                    <strong>Debut Event Recap</strong>
+                    <small>Weddings</small>
+                    <p class="detail"><b>Goal:</b> Capture the key moments of an 18th birthday.</p>
+                    <p class="detail"><b>Result:</b> A shareable recap for family and guests.</p>
+                </article>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/cafe-promo1.mp4"></video>
+                    <strong>Cafe Promo Ad</strong>
+                    <small>Business Ads</small>
+                    <p class="detail"><b>Goal:</b> Drive weekend foot traffic for a local cafe.</p>
+                    <p class="detail"><b>Result:</b> A 30-second vertical ad for Reels and TikTok.</p>
+                </article>
+
+                <article class="project">
+                    <video class="thumb" controls preload="metadata" playsinline src="videos/online-shop1.mp4"></video>
+                    <strong>Online Shop Product Ad</strong>
+                    <small>Business Ads</small>
+                    <p class="detail"><b>Goal:</b> Show product details in 15 seconds.</p>
+                    <p class="detail"><b>Result:</b> Clear product shots with captions.</p>
+                </article>
+
             </div>
         </section>
 
@@ -84,25 +110,25 @@
                     <h3>Short-form</h3>
                     <p>Reels, TikTok and Shorts up to 60 seconds.</p>
                     <p class="meta">Turnaround: 2 days &middot; 2 revisions</p>
-                    <a class="btn small" href="#contact" data-service="Short-form">Choose this</a>
+                    <a class="btn small" href="#contact">Choose this</a>
                 </article>
                 <article class="card">
                     <h3>YouTube long-form</h3>
                     <p>Pacing, captions and thumbnail for videos up to 15 minutes.</p>
                     <p class="meta">Turnaround: 5 days &middot; 2 revisions</p>
-                    <a class="btn small" href="#contact" data-service="YouTube long-form">Choose this</a>
+                    <a class="btn small" href="#contact">Choose this</a>
                 </article>
                 <article class="card">
                     <h3>Wedding and event</h3>
                     <p>A highlight film of 3 to 5 minutes with color grade.</p>
                     <p class="meta">Turnaround: 10 days &middot; 3 revisions</p>
-                    <a class="btn small" href="#contact" data-service="Wedding / Event">Choose this</a>
+                    <a class="btn small" href="#contact">Choose this</a>
                 </article>
                 <article class="card">
                     <h3>Promo and ads</h3>
                     <p>Product or promo ads with motion graphics and sound cleanup.</p>
                     <p class="meta">Turnaround: 3 days &middot; 2 revisions</p>
-                    <a class="btn small" href="#contact" data-service="Promo / Ad">Choose this</a>
+                    <a class="btn small" href="#contact">Choose this</a>
                 </article>
             </div>
             <p class="note">Prices are shared in the quote reply, based on your brief.</p>
@@ -134,19 +160,19 @@
             </div>
         </section>
 
-        <!-- Contact / Quote Form Section -->
+        <!-- Contact / Quote Form Section (walay JS: mo-open ang email app) -->
         <section id="contact" class="cta">
             <h2>Request a Quote</h2>
             <p>Send a short brief. Your email app opens with the details filled in, ready to send.</p>
-            <form id="quoteForm" novalidate>
+            <form action="mailto:hello@lumencutstudio.example?subject=Quote request" method="post" enctype="text/plain">
                 <label for="name">Your name</label>
-                <input type="text" id="name" name="name" required>
+                <input type="text" id="name" name="Name" required>
 
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="Email" required>
 
                 <label for="service">Service</label>
-                <select id="service" name="service" required>
+                <select id="service" name="Service" required>
                     <option value="">Choose a service</option>
                     <option>Short-form</option>
                     <option>YouTube long-form</option>
@@ -155,7 +181,7 @@
                 </select>
 
                 <label for="budget">Budget range (PHP)</label>
-                <select id="budget" name="budget">
+                <select id="budget" name="Budget">
                     <option>Under 3,000</option>
                     <option>3,000 - 10,000</option>
                     <option>10,000 - 30,000</option>
@@ -163,31 +189,19 @@
                 </select>
 
                 <label for="deadline">Deadline</label>
-                <input type="date" id="deadline" name="deadline">
+                <input type="date" id="deadline" name="Deadline">
 
                 <label for="link">Footage link</label>
-                <input type="url" id="link" name="link" placeholder="https://drive.google.com/...">
+                <input type="url" id="link" name="Footage link" placeholder="https://drive.google.com/...">
 
                 <label for="message">Project brief</label>
-                <textarea id="message" name="message" rows="4" required></textarea>
+                <textarea id="message" name="Brief" rows="4" required></textarea>
 
-                <p class="error" id="formError" role="alert"></p>
                 <button type="submit" class="btn">Send quote request</button>
             </form>
-            <p class="success" id="formSuccess" hidden>Thanks! Your email app should open now. If it does not, email hello@lumencutstudio.example directly.</p>
         </section>
 
     </main>
-
-    <!-- Project case-study dialog -->
-    <dialog id="caseDialog">
-        <h3 id="caseTitle"></h3>
-        <p><strong>Goal:</strong> <span id="caseGoal"></span></p>
-        <p><strong>Role:</strong> <span id="caseRole"></span></p>
-        <p><strong>Tools:</strong> <span id="caseTools"></span></p>
-        <p><strong>Result:</strong> <span id="caseResult"></span></p>
-        <button class="btn small" id="caseClose">Close</button>
-    </dialog>
 
     <!-- Footer -->
     <footer class="site-footer">
@@ -196,6 +210,5 @@
         <p>&copy; 2026 Lumen Cut Studio. Website developed by Dave Ruzzel Legaspi.</p>
     </footer>
 
-    <script src="js/script.js"></script>
 </body>
 </html>
