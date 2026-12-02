@@ -148,8 +148,25 @@ body:not(:has(:target)) nav a[href="#home"] {
     margin-bottom: 1.5rem;
 }
 
+/* Home: featured projects ug services summary */
+.home-extra {
+    max-width: 1100px;
+    margin: 3rem auto 0;
+    text-align: left;
+}
+
+.home-extra h2 {
+    margin-top: 3rem;
+}
+
+.home-extra .btn {
+    margin-top: 1.5rem;
+}
+
 .about {
     max-width: 900px;
+    border-left: 4px solid #2EC4B6;
+    background: #1B1F27;
 }
 
 /* Cards */
@@ -251,7 +268,7 @@ body:not(:has(:target)) nav a[href="#home"] {
     border: 1px solid #2EC4B6;
 }
 
-.project:hover { outline: 2px solid #FFB000; }
+.project:hover { outline: 2px solid #2EC4B6; }
 .project strong, .project small, .project .detail { padding: 0 1rem; }
 .project small { color: #2EC4B6; }
 .project .detail { margin: 0; font-size: 0.92rem; }
@@ -296,6 +313,12 @@ form .btn { border: 0; margin-top: 1rem; cursor: pointer; justify-self: start; }
 .site-footer p {
     margin: 0 0 0.4rem;
     max-width: none;
+}
+
+/* Footer privacy note */
+.site-footer .privacy {
+    font-size: 0.85rem;
+    opacity: 0.8;
 }
 
 /* Phones */
